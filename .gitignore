@@ -1,0 +1,15 @@
+.idea/
+*.iml
+.DS_Store
+
+android/.gradle/
+android/build/
+android/**/build/
+android/local.properties
+
+server/.venv/
+server/.pytest_cache/
+server/.mypy_cache/
+server/storage/
+server/__pycache__/
+server/**/*.pyc

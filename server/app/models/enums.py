@@ -1,0 +1,18 @@
+from enum import StrEnum
+
+
+class JobStatus(StrEnum):
+    QUEUED = "QUEUED"
+    PROCESSING = "PROCESSING"
+    READY = "READY"
+    FAILED = "FAILED"
+
+
+class JobStep(StrEnum):
+    QUEUED = "QUEUED"
+    EXTRACTING_AUDIO = "EXTRACTING_AUDIO"
+    TRANSCRIBING = "TRANSCRIBING"
+    TRANSLATING = "TRANSLATING"
+    COMPOSING_SUBTITLE = "COMPOSING_SUBTITLE"
+    READY = "READY"
+    FAILED = "FAILED"
